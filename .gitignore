@@ -1,0 +1,22 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+.env.*
+!.env.example
+
+frontend/node_modules/
+frontend/dist/
+frontend/.env.local
+frontend/.env.production
+
+# Runtime / local state (may contain game IDs)
+games_state.json
+
+.idea/
+
+.DS_Store
+*.log
+Archive.zip
+erl_crash.dump

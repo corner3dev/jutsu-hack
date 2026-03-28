@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+inference-sdk
+httpx
+pydantic
+python-dotenv
+google-genai
+fishjam-server-sdk

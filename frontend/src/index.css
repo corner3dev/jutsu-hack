@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+@theme {
+  /* Naruto-authentic dark palette */
+  --color-bg: #0a0c12;
+  --color-card: #12162a;
+  --color-text: #eef2ff;
+  --color-muted: #9aa3bf;
+  --color-border: #2a3148;
+
+  /* Leaf green */
+  --color-leaf: #3d8b37;
+  --color-leaf-light: #5cf29c;
+
+  /* Sharingan red */
+  --color-sharingan: #e23a5b;
+  --color-sharingan-light: #ff4d6a;
+
+  /* Rasengan blue */
+  --color-rasengan: #2a6cff;
+  --color-rasengan-light: #2ee6d3;
+
+  /* Accent (orange/fire) */
+  --color-accent: #ff7a18;
+  --color-accent-dark: #c45c12;
+
+  /* Chakra blue gradient endpoints */
+  --color-chakra-start: #2a6cff;
+  --color-chakra-end: #2ee6d3;
+
+  /* HP red gradient endpoints */
+  --color-hp-start: #e23a5b;
+  --color-hp-end: #ff7a18;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: system-ui, sans-serif;
+  background: radial-gradient(ellipse 120% 80% at 50% 0%, #1a1f35 0%, var(--color-bg) 55%);
+  color: var(--color-text);
+  color-scheme: dark;
+}
